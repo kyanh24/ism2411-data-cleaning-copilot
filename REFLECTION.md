@@ -1,0 +1,11 @@
+Reflection
+
+This project taught me how to take a messy dataset and turn it into something clean and usable through a structured Python script. I began with a raw sales CSV that included inconsistent column names, extra whitespace, missing values, and negative numbers that clearly did not belong in the data. My goal was to build a simple but professional cleaning pipeline that loads the data, cleans it step by step, and produces a final processed version that is ready for analysis.
+
+During the assignment, I used GitHub Copilot to help generate some of my functions. I guided Copilot by writing comments that described exactly what each function should accomplish. For example, before writing the load_data function and the clean_column_names function, I added comments explaining their purpose. This helped Copilot provide a meaningful starting point for the code. Once I accepted the suggestions, I still needed to review them carefully and make sure the logic matched the needs of my project.
+
+I changed several things in Copilot’s suggestions to make them clearer and more accurate. Some variable names did not match the rest of my script, so I renamed them to keep a consistent style. In a few places Copilot added extra lines or harder to read logic, so I simplified the steps to make the code easier to understand. I also added additional cleaning actions that were specific to my dataset, such as removing rows with negative values or trimming whitespace. These changes were necessary because Copilot generates helpful patterns, but it cannot know the exact context unless I shape the code myself.
+
+Through this project, I learned both technical and practical lessons. I learned how to clean real data using pandas and how to organize a Python script in a clear sequence of steps. I also learned that Copilot is most effective when I already understand the problem and can guide it with clear instructions. It speeds up the writing process, but I am still responsible for checking everything and making sure the code fits the project’s requirements.
+
+Overall, this assignment helped me build confidence in working with data cleaning tasks and in using Copilot as a supportive tool rather than something to rely on blindly. The final project feels professional, organized, and suitable to include in a portfolio or show to a recruiter.
